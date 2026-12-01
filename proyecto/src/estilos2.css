@@ -1,0 +1,14 @@
+.acordeon-navidad {
+  --bs-accordion-bg: #7d0705;
+  --bs-accordion-color: #fff8ee;
+  --bs-accordion-border-color: rgba(230, 184, 76, 0.45);
+  --bs-accordion-btn-color: #fff8ee;
+  --bs-accordion-btn-bg: #7d0705;
+  --bs-accordion-active-color: #f3d078;
+  --bs-accordion-active-bg: #5e0503;
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(230, 184, 76, 0.35);
+}
+
+.acordeon-navidad .accordion-button::after {
+  filter: brightness(0) saturate(100%) invert(94%) sepia(14%) saturate(650%) hue-rotate(335deg) brightness(104%) contrast(98%);
+}

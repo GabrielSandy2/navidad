@@ -1,0 +1,37 @@
+.Padre{
+    background-color: #A60B08;
+}
+
+.Menu,.titulos{
+    background-color: #1D2E19;
+    display: grid;
+    place-items: center;
+}
+
+.contenido{
+  min-height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+h1,h2{
+    color: #C4C4D0;
+}
+
+p{
+    color: #C4C4D0;
+}
+
+.menu-navidad a {
+  text-decoration: none;
+  color: #fff8ee;
+  font-weight: 600;
+}
+
+.menu-navidad a:hover,
+.menu-navidad a:focus {
+  color: #f3d078;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
