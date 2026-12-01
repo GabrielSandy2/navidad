@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
-import './estilos.css';
+import "./estilos.css";
 import Principal from "./Paginas/Principal";
 import Pagina2 from "./Paginas/Pagina2";
 import Pagina3 from "./Paginas/Pagina3";
@@ -8,47 +8,62 @@ import Pagina5 from "./Paginas/Pagina5";
 
 export default function Inicio() {
   return (
-    <div className="border Padre">
-      <div className="titulos border">
-        <h2>Titulos</h2>
-      </div>
+    <div className="Padre">
+      <header className="titulos border-bottom text-center">
+        <p className="subtitulo-principal">Mi pagina web de navidad </p>
+      </header>
 
       <BrowserRouter>
-        <div className="Menu border menu-navidad d-flex justify-content-center flex-wrap gap-4 py-2">
-          <nav style={{ display: "flex", gap: "12px" }}>
-            <Link to="/"><h2>Principal</h2></Link>
-            <Link to="/pagina-1"><h2>Página 2</h2></Link>
-            <Link to="/pagina-2"><h2>Página 3</h2></Link>
-            <Link to="/pagina-3"><h2>Página 4</h2></Link>
-            <Link to="/pagina-4"><h2>Página 5</h2></Link>
-          </nav>
-        </div>
+        <nav className="Menu menu-navidad border-bottom">
+          <div className="menu-links">
+            <Link className="menu-link" to="/">Inicio</Link>
+            <Link className="menu-link" to="/pagina-1">Galería</Link>
+            <Link className="menu-link" to="/pagina-2">Momentos</Link>
+            <Link className="menu-link" to="/pagina-3">Tradiciones</Link>
+            <Link className="menu-link" to="/pagina-4">Películas</Link>
+          </div>
+        </nav>
 
-        <div className="contenido">
-          <div className="container text-center">
-            <div className="row">
-              <div className="col-7 border">
-                <Routes>
-                  <Route path="/" element={<Principal />} />
-                  <Route path="/pagina-1" element={<Pagina2 />} />
-                  <Route path="/pagina-2" element={<Pagina3 />} />
-                  <Route path="/pagina-3" element={<Pagina4 />} />
-                  <Route path="/pagina-4" element={<Pagina5 />} />
-                </Routes>
+        <main className="contenido">
+          <div className="container-xl">
+            <div className="row g-4 align-items-stretch">
+              <div className="col-12 col-lg-8">
+                <div className="panel-principal h-100">
+                  <Routes>
+                    <Route path="/" element={<Principal />} />
+                    <Route path="/pagina-1" element={<Pagina2 />} />
+                    <Route path="/pagina-2" element={<Pagina3 />} />
+                    <Route path="/pagina-3" element={<Pagina4 />} />
+                    <Route path="/pagina-4" element={<Pagina5 />} />
+                  </Routes>
+                </div>
               </div>
-              <div className="col-5 border d-flex flex-column justify-content-center align-items-center">
-                <h2>GMAIL: loremipsum@gmail.com</h2>
-                <h2>Instagram: @lorem_ipsum_206</h2>
-                <h2>Facebook: Lorem Ipsum</h2>
-              </div>
+
+              <aside className="col-12 col-lg-4">
+                <div className="panel-contacto h-100">
+                  <h2 className="contacto-titulo">Mis redes</h2>
+                  <div className="contacto-item">
+                    <span className="contacto-label">Correo</span>
+                    <p>loremipsum@gmail.com</p>
+                  </div>
+                  <div className="contacto-item">
+                    <span className="contacto-label">Instagram</span>
+                    <p>@lorem_ipsum_206</p>
+                  </div>
+                  <div className="contacto-item">
+                    <span className="contacto-label">Facebook</span>
+                    <p>Lorem Ipsum</p>
+                  </div>
+                </div>
+              </aside>
             </div>
           </div>
-        </div>
+        </main>
       </BrowserRouter>
 
-      <div className="border">
+      <footer className="pie-navidad border-top">
         <p>Sander Gabriel Sandi Muñoz</p>
-      </div>
+      </footer>
     </div>
   );
 }

@@ -1,14 +1,24 @@
 .acordeon-navidad {
-  --bs-accordion-bg: #7d0705;
-  --bs-accordion-color: #fff8ee;
-  --bs-accordion-border-color: rgba(230, 184, 76, 0.45);
-  --bs-accordion-btn-color: #fff8ee;
-  --bs-accordion-btn-bg: #7d0705;
-  --bs-accordion-active-color: #f3d078;
-  --bs-accordion-active-bg: #5e0503;
-  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(230, 184, 76, 0.35);
+  --bs-accordion-bg: #fffdf9;
+  --bs-accordion-color: var(--navidad-text);
+  --bs-accordion-border-color: rgba(212, 169, 78, 0.35);
+  --bs-accordion-btn-color: var(--navidad-red-dark);
+  --bs-accordion-btn-bg: #fffdf9;
+  --bs-accordion-active-color: var(--navidad-green-dark);
+  --bs-accordion-active-bg: var(--navidad-cream-soft);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(212, 169, 78, 0.25);
+  border: 1px solid rgba(212, 169, 78, 0.35);
+}
+
+.acordeon-navidad .accordion-button {
+  font-weight: 600;
+}
+
+.acordeon-navidad .accordion-body {
+  color: var(--navidad-text);
+  line-height: 1.6;
 }
 
 .acordeon-navidad .accordion-button::after {
-  filter: brightness(0) saturate(100%) invert(94%) sepia(14%) saturate(650%) hue-rotate(335deg) brightness(104%) contrast(98%);
+  filter: brightness(0) saturate(100%) invert(19%) sepia(18%) saturate(1337%) hue-rotate(96deg) brightness(93%) contrast(92%);
 }
